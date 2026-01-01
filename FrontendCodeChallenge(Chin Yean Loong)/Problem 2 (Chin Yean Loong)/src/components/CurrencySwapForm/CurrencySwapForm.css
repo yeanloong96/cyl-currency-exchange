@@ -1,0 +1,106 @@
+.swap-form-container {
+  width: 100%;
+  animation: fadeInUp 0.6s ease-out 0.2s both;
+}
+
+.swap-form {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius-2xl);
+  padding: var(--spacing-2xl);
+  box-shadow: var(--shadow-lg);
+}
+
+.switch-button {
+  width: 48px;
+  height: 48px;
+  margin: -24px auto var(--spacing-lg);
+  background: var(--gradient-primary);
+  border: 4px solid white;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: var(--transition-base);
+  color: white;
+  position: relative;
+  z-index: 1;
+  box-shadow: var(--shadow-sm);
+}
+
+.switch-button:hover:not(:disabled) {
+  transform: rotate(180deg) scale(1.1);
+  box-shadow: var(--shadow-md);
+}
+
+.switch-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: var(--color-error);
+  font-size: var(--font-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: rgba(var(--color-error-rgb), 0.1);
+  border-radius: var(--radius-sm);
+  animation: shake 0.3s ease;
+}
+
+.general-error {
+  margin: var(--spacing-lg) 0 var(--spacing-sm);
+}
+
+.success-message {
+  color: var(--color-success);
+  font-size: var(--font-sm);
+  margin: var(--spacing-lg) 0 var(--spacing-sm);
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: rgba(var(--color-success-rgb), 0.1);
+  border-radius: var(--radius-sm);
+  text-align: center;
+  animation: fadeIn 0.3s ease;
+}
+
+.loading-state,
+.error-state {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius-2xl);
+  padding: var(--spacing-3xl) var(--spacing-2xl);
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+}
+
+.loading-state p {
+  margin-top: var(--spacing-lg);
+  color: var(--color-text-secondary);
+}
+
+.error-state p {
+  color: var(--color-error);
+  margin-bottom: var(--spacing-sm);
+}
+
+.error-hint {
+  color: var(--color-text-secondary) !important;
+  font-size: var(--font-sm) !important;
+}
+
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid rgba(var(--color-primary-rgb), 0.2);
+  border-top-color: var(--color-primary);
+  border-radius: var(--radius-full);
+  animation: spin 1s linear infinite;
+  margin: 0 auto;
+}
+
+@media (max-width: 640px) {
+  .swap-form {
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-xl);
+  }
+}
